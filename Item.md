@@ -30,6 +30,8 @@ Name : Type  | Description
   **statuses** : `JSON Array`  | les status d'un item au cours du temps (aka Big Data)
   **> statuses.name** : `String`  | le nom du status (Ex : `"Surplus", "Manque", "Fissure", "Dechirure"`)
   **> statuses.date** : `Date (dd/mm/yyyy)`  | la date d'apparution du statut
+  **imageName** : `String`  | le nom de l'image avec son extension
+  **isAssoOnly** : `Boolean`  | si l'Item est uniquement disponible au Asso ou a tout le monde
 
 
 ## Exemple d'un item consommable
