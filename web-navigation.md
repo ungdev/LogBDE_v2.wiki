@@ -21,26 +21,21 @@ Lorsqu'un menu (ou une entité/panneau si les menus sont cachés) possède des n
 
 ## Panneau Utilisateur
 
-Le menu Utilisateur est nommé d'après l'utilisateur. A droite du nom de l'utilisateur, on retrouve un chevron (>) orienté vers le bas, permettant d'accéder aux options suivantes:
+Le panneau Utilisateur est nommé d'après l'utilisateur. A droite du nom de l'utilisateur, on retrouve un chevron (>) orienté vers le bas, permettant d'accéder aux options suivantes:
   - paramètres
   - déconnexion
   - aide
 
-L'interface <Utilisateur> est très semblable à l'interface des entités standards. Elle dispose donc des menus suivants:
-
-Le panneau Utilisateur est similaire au panneau des entités, et dispose ainsi des menus suivants:
-  - Inventaire
-    - Espaces de stockage
-  - Prêts
-  - Emprunts
-    - Evenements
-
-Autrement dit, les menus suivants sont indisponibles:
-  - Gestion
+Le panneau Utilisateur ne contient que les emprunts de l'utilisateur.
 
 ## Panneau administration
 
 L'interface d'administration permet de gérer les utilisateurs, les groupes d'utilisateurs et les entités.
+
+Le panneau d'administration dispose des menus suivants:
+  - Utilisateurs
+  - Groupes
+  - Entités
 
 ## Panneau Entités 
 
@@ -56,6 +51,37 @@ Chaque entité dispose des menus suivants:
   - Gestion
     - Membres
     - Entités filles
+
+## Représentation
+
+```
+┌───────────────────┬────────────────────────────────────────────────────────┐
+│ Jane DOE ⌄        │                                                        │
+│   Emprunts        │                                                        │
+│ Administration    │                                                        │
+│   Utilisateurs    │                                                        │
+│   Groupe          │                                                        │
+│   Paramètres      │                                                        │
+│ Entités +         │                                                        │
+│   BDE ▼           │                                                        │
+│     Inventaire    │                                                        │
+│     Prêts         │                                                        │
+│     Emprunts      │                                                        │
+│     Gestion       │                                                        │
+│   UNG ▼           │                                                        │
+│     Inventaire    │                                                        │
+│     Prêts         │                                                        │
+│     Emprunts      │                                                        │
+│     Gestion       │                                                        │
+│   Gala ▶          │                                                        │
+│                   │                                                        │
+│                   │                                                        │
+│                   │                                                        │
+│                   │                                                        │
+│                   │                                                        │
+│                   │                                                        │
+└───────────────────┴────────────────────────────────────────────────────────┘
+```
 
 ## Entités
 
