@@ -34,3 +34,13 @@ Attribution des emprunts
 Génération automatique fiche de prêts
 
 Possibilité d'emprunter à soit même (réservation) (pas de caution)
+
+Plage horaire de l'emprunt / du retour (selon les horaires de dispo du respo de la location)
+
+Visibilité et alertes sur emprunts
+  Responsables de l'emprunt
+  (en cas d'assos) responsables de l'asso
+
+Pour faciliter les retours, si le respo ne marque pas l'objet retourné explicitement --> Notification au respo
+  --> Si le respo ignore la notification, l'objet est marqué comme 'retour implicite' après une certaine période
+    --> Configurable
