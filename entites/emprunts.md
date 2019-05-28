@@ -44,3 +44,6 @@ Visibilité et alertes sur emprunts
 Pour faciliter les retours, si le respo ne marque pas l'objet retourné explicitement --> Notification au respo
   --> Si le respo ignore la notification, l'objet est marqué comme 'retour implicite' après une certaine période
     --> Configurable
+
+Emprunts max selon profile
+  Ex: 2 tentes max pour etudiants / pas de limite pour associations
