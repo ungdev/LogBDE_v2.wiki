@@ -21,7 +21,7 @@ Politique si emprunt non validé à l'échéance de l'évènement
   Refuser l'emprunt
 
 Commentaire pour l'emprunt
- 
+
 Emprunt
   Liste d'objet
 
@@ -47,3 +47,6 @@ Pour faciliter les retours, si le respo ne marque pas l'objet retourné explicit
 
 Emprunts max selon profile
   Ex: 2 tentes max pour etudiants / pas de limite pour associations
+
+Retour de l'emprunt
+  Etat de rendu (Réponses prédéfinies)

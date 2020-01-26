@@ -18,7 +18,7 @@ Roles:
     Droits: tout
     Période par défaut: Jusqu'à prochaine nomination
     Restrictions: unique
-  Respo log: 
+  Respo log:
     Droits: gestion de l'inventaire
     Période par défaut: Période actuelle
     Restrictions: aucune
@@ -28,13 +28,13 @@ Entités fille:
 Membres:
   Jane Doe:
     Roles:
-      Président: 
+      Président:
         Période d'attribution: Jusqu'à prochaine nomination
   John Doe:
     Roles:
       Respo Logistique:
         Période d'attribution: P18
-   
+
 Une entité dispose également des objets suivant:
   un inventaire
   un/des espaces de stockage
@@ -80,5 +80,15 @@ Partage de l'inventaire d'une entité fille vers une entité mère (option, à l
       Mère partage        / fille ne partage pas : non partagé
       Mère partage        / fille partage        : partagé
 
+- Mère: UNG, Fille: GameUTT,
+L'UNG partage l'inventaire de GameUTT, mais n'as pas le droit de valider les emprunts demandés à GameUTT
+- Mère: BDE, Fille: Club ONS
+Le BDE ne partage pas l'inventaire et n'a pas le droit de valider les emprunts
+- Mère: BDE, Fille: Foyer
+Partage pas l'inventaire, mais à le droit de valider les emprunts (si le foyer ne répond pas) ?
 
 
+Droits:
+  - Validation d'emprunts / retour
+  - Emprunts pour l'asso
+  - Inventaire de l'asso

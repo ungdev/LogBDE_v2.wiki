@@ -1,4 +1,11 @@
-# Type d'objets
+# Vues
+
+Inventaire
+  Objets ( Individuel / Liste )
+    Liste des types d'objets à gauche
+  Emplacements de stockage
+  Types d'objets
+
 
 # Item
 
@@ -16,23 +23,30 @@ Les champs marqués d'un ~ sont obligatoires
   Autorisation d'emprunt
     Entité: Politique d'attribution
   [Informations additionnelles]
-  Utilisation actuelle
-    Events
-  Etat actuelle de l'objet
-  Location (y/n)
+  Utilisation
+    Actuelle (pour du temps réel)
+      Stockage / Emprunt
+    Précédent (si évènement juste avant)
+    Planning
+      Evènement+Responsable
+  Etat actuel de l'objet
   Consommable (y/n)
-  Caution (Non consommable):
-    Entité: Coût de la caution
-  Prix (Consommable / Location)
+    Entité - Prix de vente
+  Location
+    Entité - Prix de la caution
+  Emprunt
+    Entité - Prix de la location
+    Entité - Prix de la caution
 
 ### Inventaire
 
-L'inventaire est une liste de (emplacement de stockage, quantité). Indiquant ainsi où son les objets et en quelle quantité.
+L'inventaire est la combinaison de:
+  - liste d'objets (emplacement de stockage, quantité). Indiquant ainsi où son les objets et en quelle quantité.
+  - objets individuels
 
 L'emplacement de stockage par défaut et l'emplacement de stockage par défaut de l'entité propriétaire.
 
-Lors de la visualisation 
-
+Lors de la visualisation
 
 ### Quantité
 
@@ -78,8 +92,8 @@ Informations additionnelles peut contenir soit du texte, soit d'autres propriét
 
 Gestion des droits d'emprunts
   Groupes peuvent ou non emprunter un certain type d'objet
-  
-Autorisation emprunts par defaut, 
+
+Autorisation emprunts par defaut,
 
 Liste des emprunts passés / présent / futur de cette objet (default to présent / futur )
 

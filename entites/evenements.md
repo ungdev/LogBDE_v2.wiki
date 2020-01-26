@@ -2,18 +2,31 @@
 
 ## Propriétés
   Nom
-  Groupe(s) organisateur
-  Responsable
+  Organisateur(s) [Individu / Groupe]
+  Responsable(s)
   Période
     Début Installation (choix date / période dans l'UI)
-    Début Event
+    Début Event ( Date + Heure )
     Fin Event (choix date / durée dans l'UI)
     Fin Installation (choix date / durée dans l'UI)
-  Emplacement
+  Emplacement(s)
+  Statut
   [Lieux de stockages]
+  Événement parent
+  Sous événement(s)
+  Liste d'objets
+    Emplacement précédents (permet de retrouver un objet si utilisé par un évènement précédent mais non rendu)
+    Objets manquant (permet location/achat)
+    Utilisation consommable
 
 ??? Un évènement peut être un sous évenement d'un autre: Semaine d'intégration --> Soirée d'intégration
 OU tag
+
+### Détails propriétés
+
+Si organisateur = individu, responsable = organisateur
+
+Sur les dates et heures, possibilité de choisir soit en absolu (date) ou en relatif (durée) par rapport à un autre jalon (début/fin)
 
 ## Fonctionnalités
 
